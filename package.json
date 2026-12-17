@@ -1,0 +1,28 @@
+{
+  "name": "tokenize-art",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.11.0 <25"
+  },
+  "scripts": {
+    "compile": "hardhat build",
+    "deploy": "hardhat run deployment/deploy.ts --network sepolia",
+    "mint": "hardhat run mint/mint.ts --network sepolia",
+    "inspect": "hardhat run mint/inspect.ts --network sepolia",
+    "dev": "vite mint/website --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.6.1",
+    "ethers": "6.17.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "4.2.1",
+    "@nomicfoundation/hardhat-keystore": "3.1.2",
+    "@types/node": "24.10.1",
+    "hardhat": "3.18.0",
+    "typescript": "5.9.3",
+    "vite": "8.0.16"
+  }
+}
