@@ -5,7 +5,7 @@ This is an ERC-721 collection of 42 NFTs on Ethereum Sepolia. All 42 show the sa
 | | |
 | --- | --- |
 | Network | Ethereum Sepolia (chain ID 11155111) |
-| Contract | [`0xA9Fea1C5AC53de06d28e3Cec7eB69FD71d1acC15`](https://sepolia.etherscan.io/address/0xA9Fea1C5AC53de06d28e3Cec7eB69FD71d1acC15) |
+| Contract | [`0xeAa3abb0af5a0DFC82733Dd65fEd7a2dE52E5E41`](https://sepolia.etherscan.io/address/0xeAa3abb0af5a0DFC82733Dd65fEd7a2dE52E5E41) |
 | First token | #1, owned by `0x73545154041B19e26c6540EAAB193cA7534C30eE` |
 | Full-size image on IPFS | [`ipfs://bafybeif2ycfxbwmxtqiwdsacj3s45dbv7ohjixufxku6fldcbyl4sgp3ou`](https://gateway.pinata.cloud/ipfs/bafybeif2ycfxbwmxtqiwdsacj3s45dbv7ohjixufxku6fldcbyl4sgp3ou) |
 

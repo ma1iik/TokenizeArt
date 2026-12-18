@@ -6,7 +6,7 @@ import deployment from "../../../deployment/sepolia.json" with { type: "json" };
 // contract functions we use
 const abi = [
   "function mint() returns (uint256)",
-  "function totalMinted() view returns (uint256)",
+  "function totalSupply() view returns (uint256)",
   "function imageURI() view returns (string)",
   "event Transfer(address indexed from, address indexed to, uint256 indexed tokenId)",
 ];
@@ -29,7 +29,7 @@ window.addEventListener("eip6963:announceProvider", (event) => {
 window.dispatchEvent(new Event("eip6963:requestProvider"));
 
 async function showCount() {
-  const minted = Number(await reader.totalMinted());
+  const minted = Number(await reader.totalSupply());
   counter.textContent = String(minted);
   button.disabled = minted === 42;
 }

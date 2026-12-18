@@ -18,7 +18,7 @@ contract ImageStore {
 // the NFT, 42 copies, all on-chain
 contract TokenizeArt is ERC721 {
     uint256 public constant MAX_SUPPLY = 42;
-    uint256 public totalMinted;
+    uint256 public totalSupply;
     string public artist;
     address public immutable imageStore;
 
@@ -49,9 +49,9 @@ contract TokenizeArt is ERC721 {
 
     // anyone can mint, caller owns it
     function mint() external returns (uint256 tokenId) {
-        if (totalMinted == MAX_SUPPLY) revert SoldOut();
+        if (totalSupply == MAX_SUPPLY) revert SoldOut();
         // count first, no double mint
-        tokenId = ++totalMinted;
+        tokenId = ++totalSupply;
         _safeMint(msg.sender, tokenId);
     }
 

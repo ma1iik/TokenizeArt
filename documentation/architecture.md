@@ -38,7 +38,7 @@ Written for this project, in `code/TokenizeArt.sol`:
 | Constructor | Checks the login and image size, then stores the login and creates `ImageStore` with the image. |
 | `mint()` | Gives the next token to the caller. Fails once 42 exist. It is free apart from gas. |
 | `tokenURI(id)` | Returns the metadata of an existing token. |
-| `totalMinted()`, `MAX_SUPPLY()`, `artist()`, `imageStore()` | Read the stored values. |
+| `totalSupply()`, `MAX_SUPPLY()`, `artist()`, `imageStore()` | Read the stored values. |
 | `imageURI()` | Reads the image from `ImageStore` and returns it as a data URI. |
 
 Inherited from OpenZeppelin:
